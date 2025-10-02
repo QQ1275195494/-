@@ -1,0 +1,4 @@
+D:/ScreenCapturePython/build/temp.win-amd64-cpython-39/Release/CMakeFiles/dxcapture.dir
+D:/ScreenCapturePython/build/temp.win-amd64-cpython-39/Release/CMakeFiles/ALL_BUILD.dir
+D:/ScreenCapturePython/build/temp.win-amd64-cpython-39/Release/CMakeFiles/ZERO_CHECK.dir
+D:/ScreenCapturePython/build/temp.win-amd64-cpython-39/Release/thirdparty/pybind11/CMakeFiles/ALL_BUILD.dir

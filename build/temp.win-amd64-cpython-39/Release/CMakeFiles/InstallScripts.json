@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/ScreenCapturePython/build/temp.win-amd64-cpython-39/Release/cmake_install.cmake",
+		"D:/ScreenCapturePython/build/temp.win-amd64-cpython-39/Release/thirdparty/pybind11/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

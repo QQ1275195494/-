@@ -1,0 +1,19 @@
+# CMake generation dependency list for this directory.
+D:/ScreenCapturePython/thirdparty/pybind11/CMakeLists.txt
+D:/ScreenCapturePython/thirdparty/pybind11/tools/JoinPaths.cmake
+D:/ScreenCapturePython/thirdparty/pybind11/tools/pybind11Common.cmake
+D:/ScreenCapturePython/thirdparty/pybind11/tools/pybind11NewTools.cmake
+D:/cmake/share/cmake-4.1/Modules/CMakeCheckCompilerFlagCommonPatterns.cmake
+D:/cmake/share/cmake-4.1/Modules/CMakeDependentOption.cmake
+D:/cmake/share/cmake-4.1/Modules/CMakePackageConfigHelpers.cmake
+D:/cmake/share/cmake-4.1/Modules/CheckCXXCompilerFlag.cmake
+D:/cmake/share/cmake-4.1/Modules/CheckCXXSourceCompiles.cmake
+D:/cmake/share/cmake-4.1/Modules/FindPackageHandleStandardArgs.cmake
+D:/cmake/share/cmake-4.1/Modules/FindPackageMessage.cmake
+D:/cmake/share/cmake-4.1/Modules/FindPython.cmake
+D:/cmake/share/cmake-4.1/Modules/FindPython/Support.cmake
+D:/cmake/share/cmake-4.1/Modules/GNUInstallDirs.cmake
+D:/cmake/share/cmake-4.1/Modules/Internal/CheckCompilerFlag.cmake
+D:/cmake/share/cmake-4.1/Modules/Internal/CheckFlagCommonConfig.cmake
+D:/cmake/share/cmake-4.1/Modules/Internal/CheckSourceCompiles.cmake
+D:/cmake/share/cmake-4.1/Modules/WriteBasicConfigVersionFile.cmake

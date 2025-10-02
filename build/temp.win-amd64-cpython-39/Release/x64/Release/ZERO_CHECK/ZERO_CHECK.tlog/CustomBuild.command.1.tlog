@@ -1,0 +1,10 @@
+^D:\SCREENCAPTUREPYTHON\BUILD\TEMP.WIN-AMD64-CPYTHON-39\RELEASE\CMAKEFILES\8AE3D3D93448C636B019E5C265EEC537\GENERATE.STAMP.RULE
+setlocal
+D:\cmake\bin\cmake.exe -SD:/ScreenCapturePython -BD:/ScreenCapturePython/build/temp.win-amd64-cpython-39/Release --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/ScreenCapturePython/build/temp.win-amd64-cpython-39/Release/dxcapture.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

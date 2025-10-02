@@ -1,0 +1,12 @@
+MANIFEST.in
+README.md
+setup.py
+setup_fixed.py
+dxcapture.egg-info/PKG-INFO
+dxcapture.egg-info/SOURCES.txt
+dxcapture.egg-info/dependency_links.txt
+dxcapture.egg-info/not-zip-safe
+dxcapture.egg-info/top_level.txt
+src/dxcapture/__init__.py
+src/dxcapture/build.py
+src/dxcapture/core.py

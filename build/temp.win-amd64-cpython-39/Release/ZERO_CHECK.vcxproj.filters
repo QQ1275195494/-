@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\ScreenCapturePython\build\temp.win-amd64-cpython-39\Release\CMakeFiles\8ae3d3d93448c636b019e5c265eec537\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{C4289BE2-6B89-3F8E-8F0C-E3E0C91A7FAF}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
